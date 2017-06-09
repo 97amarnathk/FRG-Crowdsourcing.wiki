@@ -161,5 +161,4 @@ Open in your web browser the following URL:
 
 And if you see the following home page, then, your installation has been completed:
 
-
-![](http://imgur.com/DGfw5mI)
+![](http://i.imgur.com/DGfw5mI.png?1)
