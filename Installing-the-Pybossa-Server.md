@@ -72,7 +72,94 @@ Latest Redis can be installed by downloading the package directly from its offic
     sudo apt-get install redis-server
 
 Once you have downloaded it, and installed it, you will need to run two instances:
-* Lorem Ipsum Dolores
+* Redis-sever: as a master node, accepting read and write operations.
+* Redis-sentinel: as a sentinel node, to configure the master and slave Redis nodes.
+
+Redis can be run in sentinel mode with the –sentinel arg, or by its own command named: redis-sentinel. This will vary from your distribution and version of Redis, so check its help page to know how you can run it.
+
+In any case, you will need to run a sentinel node, as PYBOSSA uses it to load-balance the queries, and also to autoconfigure the master and slaves automagically.
+
+In order to run PYBOSSA, you will need first to configure a Sentinel node. Create a config file named sentinel.conf with something like this:
+
+    sentinel monitor mymaster 127.0.0.1 6379 2
+    sentinel down-after-milliseconds mymaster 60000
+    sentinel failover-timeout mymaster 180000
+    sentinel parallel-syncs mymaster 1
+
+In the contrib folder you will find a file named sentinel.conf that should be enough to run the sentinel node. Thus, for running it:
+
+    redis-server contrib/sentinel.conf --sentinel
+
+### Speeding up the site
+
+PYBOSSA comes with a Cache system that it is enabled by default. PYBOSSA uses a Redis server to cache some objects like projects, statistics, etc. The system uses the Sentinel feature of Redis, so you can have several master/slave nodes configured with Sentinel, and your PYBOSSA server will use them “automagically”.
+
+Once you have started your master Redis-server to accept connections, Sentinel will manage it and its slaves. If you add a slave, Sentinel will find it and start using it for load-balancing queries in PYBOSSA Cache system.
+
+For more details about Redis and Sentinel, please, read the official documentation.
+
+If you want to disable it, you can do it with an environment variable:
+
+    export PYBOSSA_REDIS_CACHE_DISABLED='1'
+
+export PYBOSSA_REDIS_CACHE_DISABLED='1'
+
+PYBOSSA uses the Python libraries RQ and RQScheduler to allow slow or computationally-heavy tasks to be run in the background in an asynchronous way.
+
+Some of the tasks are run in a periodic, scheduled, basis, like the refreshment of the cache and notifications sent to users, while others, like the sending of mails are created in real time, responding to events that may happen inside the PYBOSSA server, like sending an email with a recovery password.
+
+To allow all this, you will need two additional Python processes to run in the background: the worker and the scheduler. The scheduler will create the periodic tasks while other tasks will be created dynamically. The worker will execute every of them.
+
+To run the scheduler, just run the following command in a console:
+
+    rqscheduler --host IP-of-your-redis-master-node
+
+Similarly, to get the tasks done by the worker, run:
+
+    python app_context_rqworker.py scheduled_jobs super high medium low email maintenance
+
+It is also recommended the use of supervisor for running these processes in an easier way and with a single command.
+
+###Configuring your Database
+
+You need first to add a user to your PostgreSQL DB:
+
+    sudo su postgres
+    createuser -d -P pybossa
+
+Use password:
+    
+    tester
+
+when prompted
+
+After running the last command, you maybe also have to answer to these questions:
+
+* Shall the new role be a super user? Answer n (press the n key).
+* Shall the new role be allowed to create databases? Answer y (press the y key).
+* Shall the new role be allowed to create more new roles? Answer n (press the n key).
+
+And now, you can create the database:
+
+    createdb pybossa -O pybossa
+
+Finally, exit the postgresql user:
+
+    exit
+
+Then, populate the database with its tables:
+
+    python cli.py db_create
+
+Run the web server:
+
+    python run.py
+
+Open in your web browser the following URL:
+
+    http://localhost:5000
+
+And if you see the following home page, then, your installation has been completed:
 
 
-
+![](http://imgur.com/DGfw5mI)
