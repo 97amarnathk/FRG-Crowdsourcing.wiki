@@ -52,5 +52,27 @@ Installing virtualenv in the Ubuntu server could be done like this:
     # Install the required libraries
     pip install -r requirements.txt
 
+Create a settings file and enter your SQLAlchemy DB URI (you can also override default settings as needed):
+
+    cp settings_local.py.tmpl settings_local.py
+    # now edit ...
+    vim settings_local.py
+
+Create the alembic config file and set the sqlalchemy.url to point to your database:
+
+    cp alembic.ini.template alembic.ini
+    # now set the sqlalchemy.url ...
+
+### Installing Redis
+
+Since version v0.2.1, PYBOSSA uses Redis not only for caching objects and speed up the site, but also for limiting the usage of the API requests.
+
+Latest Redis can be installed by downloading the package directly from its official Redis site. Since Ubuntu 14.04 you can also use the internal package:
+
+    sudo apt-get install redis-server
+
+Once you have downloaded it, and installed it, you will need to run two instances:
+* Lorem Ipsum Dolores
+
 
 
