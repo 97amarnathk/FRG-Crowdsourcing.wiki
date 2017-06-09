@@ -15,6 +15,7 @@ PYBOSSA uses the git distributed version control system for handling the PYBOSSA
 Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
 In order to install the software, all you have to do is:
+    
     sudo apt-get install git-core
 
 ### Installing PostgreSQL database
