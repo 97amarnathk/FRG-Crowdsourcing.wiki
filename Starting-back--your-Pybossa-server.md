@@ -1,11 +1,11 @@
 This wiki page covers the process required for restarting the Pybossa server in the event of it stopping.
 
-> **Note:** Each step mentioned below is an independent process, hence requires 3 separate terminal windows. It is assumed that the current directory is the root folder of the PYBOSSA server. i.e If the PYBOSSA server resides as the directory "pybossa" in "Documents", you need to type the following command to change your directory.
+> **Note:** Each step mentioned below is an independent process, hence requires 3 separate terminal windows. It is assumed that the current directory is the root folder of the PYBOSSA server. i.e If the PYBOSSA server resides as the directory "pybossa" in "Documents", you need to type the following command to change your directory. Also make sure you have activated your virtual environment ("env" if you have followed the installation guide).
+
 ```bash
+# go to the PYBOSSA root folder
 cd Documents/pybossa
-```
-Also make sure you have activated your virtual environment ("env" if you have followed the installation guide) by the following command:
-```bash
+# activate the virtual environment 'env'
 source env/bin/activate
 ```  
 
