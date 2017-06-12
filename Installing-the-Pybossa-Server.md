@@ -58,7 +58,7 @@ Installing virtualenv in the Ubuntu server could be done like this:
 
 ### Installing the PYBOSSA Python requirements
 
-```python
+```bash
 # get the source code
 git clone --recursive https://github.com/Scifabric/pybossa
 # Access the source code folder
