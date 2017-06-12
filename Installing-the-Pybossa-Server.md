@@ -3,6 +3,7 @@ This wiki page contains a step by step guide to install the Pybossa server. Furt
 
 # Contents
 1. Setting things up
+    
     1.1 Lorem Ipsum Dolores
 
 ### Requirements Recommended
