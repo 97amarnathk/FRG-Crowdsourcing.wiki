@@ -21,7 +21,7 @@ rqscheduler --host IP-of-your-redis-master-node
 > **Note:** The default IP of your redis master node is **127.0.0.1**, so the default command should be:
 
 ```bash
-rqscheduler --host IP-of-your-redis-master-node
+rqscheduler --host 127.0.0.1
 ```
  
 
