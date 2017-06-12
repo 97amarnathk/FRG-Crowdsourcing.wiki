@@ -3,7 +3,7 @@ This wiki page contains a step by step guide to install the Pybossa server. Furt
 
 # Contents
 1. [Setting things up](https://github.com/97amarnathk/FRG-Crowdsourcing/wiki/Installing-the-Pybossa-Server#1-setting-things-up)
-    * Installing git
+    * 
     * Installing PostgreSQL
     * Installing virtualenv
     * Installing Redis
