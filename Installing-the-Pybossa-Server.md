@@ -58,17 +58,19 @@ Installing virtualenv in the Ubuntu server could be done like this:
 
 ### Installing the PYBOSSA Python requirements
 
-    # get the source code
-    git clone --recursive https://github.com/Scifabric/pybossa
-    # Access the source code folder
-    cd pybossa
-    virtualenv env
-    # Activate the virtual environment
-    source env/bin/activate
-    # Upgrade pip to latest version
-    pip install -U pip
-    # Install the required libraries
-    pip install -r requirements.txt
+```python
+# get the source code
+git clone --recursive https://github.com/Scifabric/pybossa
+# Access the source code folder
+cd pybossa
+virtualenv env
+# Activate the virtual environment
+source env/bin/activate
+# Upgrade pip to latest version
+pip install -U pip
+# Install the required libraries
+pip install -r requirements.txt
+```
 
 Create a settings file and enter your SQLAlchemy DB URI (you can also override default settings as needed):
 
