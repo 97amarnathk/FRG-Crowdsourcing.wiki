@@ -7,6 +7,17 @@ PYBOSSA uses redis sentinel node to load balance the queries and configure the m
 ```bash
 redis-server contrib/sentinel.conf --sentinel
 ```
+This should start a non ending process, showing the following message:
+
+```bash
+15:48:42 Running RQ scheduler...
+15:48:42 Checking for scheduled jobs...
+15:48:42 Checking for scheduled jobs...
+.
+.
+.
+```
+
 ### 2. Run the scheduler and the worker
 
 PYBOSSA uses the Python libraries RQ and RQScheduler to allow slow or computationally-heavy tasks to be run in the background in an asynchronous way. Some of the tasks are run in a periodic, scheduled, basis, like the refreshment of the cache and notifications sent to users, while others, like the sending of mails are created in real time, responding to events that may happen inside the PYBOSSA server, like sending an email with a recovery password.
