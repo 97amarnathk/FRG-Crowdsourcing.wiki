@@ -148,7 +148,7 @@ To run the scheduler, just run the following command in a console:
 
 ```bash
 rqscheduler --host IP-of-your-redis-master-node
-```bash
+```
 
 Similarly, to get the tasks done by the worker, run:
 
