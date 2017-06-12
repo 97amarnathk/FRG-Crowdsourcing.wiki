@@ -20,19 +20,15 @@ This wiki page contains a step by step guide to install the Pybossa server. Furt
 
 ## 1. Setting things up
 
-Before proceeding to install PYBOSSA you will need to configure some other applications and libraries in your system. In this page, you will get a step by step guide on how to install all the required packages and libraries for PYBOSSA using the latest Ubuntu Server Long Term Support version available at the moment:
-
-* Ubuntu 14.04 LTS or above.
-
-
+Before proceeding to install PYBOSSA you will need to configure some other applications and libraries in your system. In this section, you will get a step by step guide on how to install all the required packages and libraries for PYBOSSA using Ubuntu 14.04 LTS or above.
 
 ### Installing git - a distributed version control system
 
 PYBOSSA uses the git distributed version control system for handling the PYBOSSA server source code as well as the template projects.
 
-Git is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
+[Git](https://git-scm.com/) is a free and open source distributed version control system designed to handle everything from small to very large projects with speed and efficiency.
 
-In order to install the software, all you have to do is:
+To install git, type the following command in your terminal:
 
 ```bash    
 sudo apt-get install git-core
@@ -40,9 +36,7 @@ sudo apt-get install git-core
 
 ### Installing PostgreSQL database
 
-PostgreSQL is a powerful, open source object-relational database system. It has more than 15 years of active development and a proven architecture that has earned it a strong reputation for reliability, data integrity, and correctness.
-
-PYBOSSA uses PostgreSQL as the main database for storing all the data, and you the required steps for installing it are the following:
+[PostgreSQL](https://www.postgresql.org/) is a powerful, open source object-relational database system. PYBOSSA uses PostgreSQL as the main database for storing all the data. To install PostgreSQL along with other related applications and packages, type the following command in your terminal:
 
 ```bash
 sudo apt-get install postgresql postgresql-server-dev-all libpq-dev python-psycopg2
@@ -50,13 +44,11 @@ sudo apt-get install postgresql postgresql-server-dev-all libpq-dev python-psyco
 
 ### Installing virtualenv
 
-To install PYBOSSA using virtualenv as it will create an isolated Python environment, helping you to manage different dependencies and versions without having to deal with root permissions in your server machine.
+It is recommended to install PYBOSSA using virtualenv as it will create an isolated Python environment, helping in managing different dependencies and versions without having to deal with root permissions in the server machine.
 
-virtualenv creates an environment that has its own installation directories, that doesn’t share libraries with other virtualenv environments (and optionally doesn’t access the globally installed libraries either).
+virtualenv creates an environment that has its own installation directories and doesn’t share libraries with other virtualenv environments (and optionally doesn’t access the globally installed libraries either).
 
-You can install the software if you want at the system level if you have root privileges, however this may lead to broken dependencies in the OS for all your Python packages, so if possible, avoid this solution and use the virtualenv solution.
-
-Installing virtualenv in the Ubuntu server could be done like this:
+To install virtualenv, type the following command in your terminal:
 
 ```bash
 sudo apt-get install python-virtualenv
@@ -103,15 +95,15 @@ Latest Redis can be installed by downloading the package directly from its offic
 sudo apt-get install redis-server
 ```
 
-Once you have downloaded it, and installed it, you will need to run two instances:
-* Redis-sever: as a master node, accepting read and write operations.
-* Redis-sentinel: as a sentinel node, to configure the master and slave Redis nodes.
+Once you have downloaded and installed it, following 2 instances of redis need to be run:
+* **Redis-sever**: as a master node, accepting read and write operations.
+* **Redis-sentinel**: as a sentinel node, to configure the master and slave Redis nodes.
 
-Redis can be run in sentinel mode with the –sentinel arg, or by its own command named: redis-sentinel. This will vary from your distribution and version of Redis, so check its help page to know how you can run it.
+Redis can be run in sentinel mode with the –sentinel arg, or by its own command named: redis-sentinel. This will vary from your distribution and version of Redis.
 
-In any case, you will need to run a sentinel node, as PYBOSSA uses it to load-balance the queries, and also to autoconfigure the master and slaves automagically.
+PYBOSSA uses redis-sentinel to load balance its queries, and also to autoconfigure the master and the slaves automatically.
 
-In order to run PYBOSSA, you will need first to configure a Sentinel node. Create a config file named sentinel.conf with something like this:
+In order to run PYBOSSA, the Sentinel node needs to be configured. Create a config file named sentinel.conf with something like this:
 
 ```bash
 sentinel monitor mymaster 127.0.0.1 6379 2
