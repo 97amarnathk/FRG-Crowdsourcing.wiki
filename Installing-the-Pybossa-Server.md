@@ -120,7 +120,7 @@ Similarly, to get the tasks done by the worker, run:
 
 It is also recommended the use of supervisor for running these processes in an easier way and with a single command.
 
-###Configuring your Database
+### Configuring your Database
 
 You need first to add a user to your PostgreSQL DB:
 
