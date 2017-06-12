@@ -44,7 +44,9 @@ PostgreSQL is a powerful, open source object-relational database system. It has 
 
 PYBOSSA uses PostgreSQL as the main database for storing all the data, and you the required steps for installing it are the following:
 
-    sudo apt-get install postgresql postgresql-server-dev-all libpq-dev python-psycopg2
+```bash
+sudo apt-get install postgresql postgresql-server-dev-all libpq-dev python-psycopg2
+```
 
 ### Installing virtualenv
 
@@ -56,7 +58,9 @@ You can install the software if you want at the system level if you have root pr
 
 Installing virtualenv in the Ubuntu server could be done like this:
 
-   sudo apt-get install python-virtualenv
+```bash
+sudo apt-get install python-virtualenv
+```
 
 ### Installing the PYBOSSA Python requirements
 
@@ -76,14 +80,18 @@ pip install -r requirements.txt
 
 Create a settings file and enter your SQLAlchemy DB URI (you can also override default settings as needed):
 
-    cp settings_local.py.tmpl settings_local.py
-    # now edit ...
-    vim settings_local.py
+```bash
+cp settings_local.py.tmpl settings_local.py
+# now edit ...
+vim settings_local.py
+```
 
 Create the alembic config file and set the sqlalchemy.url to point to your database:
 
-    cp alembic.ini.template alembic.ini
-    # now set the sqlalchemy.url ...
+```bash
+cp alembic.ini.template alembic.ini
+# now set the sqlalchemy.url ...
+```
 
 ### Installing Redis
 
@@ -91,7 +99,9 @@ Since version v0.2.1, PYBOSSA uses Redis not only for caching objects and speed 
 
 Latest Redis can be installed by downloading the package directly from its official Redis site. Since Ubuntu 14.04 you can also use the internal package:
 
-    sudo apt-get install redis-server
+```bash
+sudo apt-get install redis-server
+```
 
 Once you have downloaded it, and installed it, you will need to run two instances:
 * Redis-sever: as a master node, accepting read and write operations.
@@ -103,14 +113,18 @@ In any case, you will need to run a sentinel node, as PYBOSSA uses it to load-ba
 
 In order to run PYBOSSA, you will need first to configure a Sentinel node. Create a config file named sentinel.conf with something like this:
 
-    sentinel monitor mymaster 127.0.0.1 6379 2
-    sentinel down-after-milliseconds mymaster 60000
-    sentinel failover-timeout mymaster 180000
-    sentinel parallel-syncs mymaster 1
+```bash
+sentinel monitor mymaster 127.0.0.1 6379 2
+sentinel down-after-milliseconds mymaster 60000
+sentinel failover-timeout mymaster 180000
+sentinel parallel-syncs mymaster 1
+```
 
 In the contrib folder you will find a file named sentinel.conf that should be enough to run the sentinel node. Thus, for running it:
 
-    redis-server contrib/sentinel.conf --sentinel
+```bash
+redis-server contrib/sentinel.conf --sentinel
+```
 
 ## 2. Speeding up the site
 
@@ -124,8 +138,6 @@ If you want to disable it, you can do it with an environment variable:
 
     export PYBOSSA_REDIS_CACHE_DISABLED='1'
 
-export PYBOSSA_REDIS_CACHE_DISABLED='1'
-
 PYBOSSA uses the Python libraries RQ and RQScheduler to allow slow or computationally-heavy tasks to be run in the background in an asynchronous way.
 
 Some of the tasks are run in a periodic, scheduled, basis, like the refreshment of the cache and notifications sent to users, while others, like the sending of mails are created in real time, responding to events that may happen inside the PYBOSSA server, like sending an email with a recovery password.
@@ -134,11 +146,15 @@ To allow all this, you will need two additional Python processes to run in the b
 
 To run the scheduler, just run the following command in a console:
 
-    rqscheduler --host IP-of-your-redis-master-node
+```bash
+rqscheduler --host IP-of-your-redis-master-node
+```bash
 
 Similarly, to get the tasks done by the worker, run:
 
-    python app_context_rqworker.py scheduled_jobs super high medium low email maintenance
+```bash
+python app_context_rqworker.py scheduled_jobs super high medium low email maintenance
+````
 
 It is also recommended the use of supervisor for running these processes in an easier way and with a single command.
 
@@ -146,8 +162,10 @@ It is also recommended the use of supervisor for running these processes in an e
 
 You need first to add a user to your PostgreSQL DB:
 
-    sudo su postgres
-    createuser -d -P pybossa
+```bash
+sudo su postgres
+createuser -d -P pybossa
+```
 
 Use password:
     
@@ -163,19 +181,27 @@ After running the last command, you maybe also have to answer to these questions
 
 And now, you can create the database:
 
-    createdb pybossa -O pybossa
+```bash
+createdb pybossa -O pybossa
+```
 
 Finally, exit the postgresql user:
 
-    exit
+```bash
+exit
+```
 
 Then, populate the database with its tables:
 
-    python cli.py db_create
+```bash
+python cli.py db_create
+```
 
 Run the web server:
 
-    python run.py
+```bash
+python run.py
+```
 
 Open in your web browser the following URL:
 
