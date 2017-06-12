@@ -3,8 +3,11 @@ This wiki page contains a step by step guide to install the Pybossa server. Furt
 
 # Contents
 1. Setting things up
-    
-    1.1 Lorem Ipsum Dolores
+2. Speeding up the site
+3. Configuring the database
+
+
+
 
 ### Requirements Recommended
 * Ubuntu 14.04 LTS or above
