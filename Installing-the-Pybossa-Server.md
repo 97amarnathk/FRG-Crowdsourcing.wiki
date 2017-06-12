@@ -4,7 +4,7 @@ This wiki page contains a step by step guide to install the Pybossa server. Furt
 # Contents
 1. [Setting things up](https://github.com/97amarnathk/FRG-Crowdsourcing/wiki/Installing-the-Pybossa-Server#1-setting-things-up)
 2. [Speeding up the site](https://github.com/97amarnathk/FRG-Crowdsourcing/wiki/Installing-the-Pybossa-Server#2-speeding-up-the-site)
-3. [Configuring the database]
+3. [Configuring the database](https://github.com/97amarnathk/FRG-Crowdsourcing/wiki/Installing-the-Pybossa-Server#3-configuring-your-database)
 
 ### Requirements Recommended
 * Ubuntu 14.04 LTS or above
