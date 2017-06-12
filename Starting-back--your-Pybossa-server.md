@@ -1,5 +1,15 @@
 This wiki page covers the process required for restarting the Pybossa server in the event of it stopping.
 
+> **Note:** Each step mentioned below is an independent process, hence requires 3 separate terminal windows. It is assumed that the current directory is the root folder of the PYBOSSA server. i.e If the PYBOSSA server resides as the directory "pybossa" in "Documents", you need to type the following command to change your directory.
+```bash
+cd Documents/pybossa
+```
+Also make sure you have activated your virtual environment ("env" if you have followed the installation guide) by the following command:
+```bash
+source env/bin/activate
+```  
+
+
 ### 1. Start the redis sentinel
 
 PYBOSSA uses redis sentinel node to load balance the queries and configure the master and the slave nodes automatically. Start the sentinel with its configuration given in the file **contrib/sentinel.conf** : 
