@@ -1,6 +1,7 @@
 
+This wiki page contains a step by step guide to install the Pybossa server. Further details can be found [here](http://docs.pybossa.com/en/latest/install.html)
 
- ## 1. Setting things up
+## 1. Setting things up
 
 Before proceeding to install PYBOSSA you will need to configure some other applications and libraries in your system. In this page, you will get a step by step guide on how to install all the required packages and libraries for PYBOSSA using the latest Ubuntu Server Long Term Support version available at the moment:
 
