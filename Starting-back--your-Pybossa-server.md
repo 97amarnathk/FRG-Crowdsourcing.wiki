@@ -18,7 +18,7 @@ To run the scheduler, just run the following command in a console:
 ```bash
 rqscheduler --host IP-of-your-redis-master-node
 ```
-> **Note:** The default IP of your redis master node is **127.0.0.1**, so the default command should be:
+> **Note:** If you have installed redis on the same server as PYBOSSA, the default IP of you redis master node should be **127.0.0.1**, so the default command should be:
 
 ```bash
 rqscheduler --host 127.0.0.1
