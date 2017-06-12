@@ -2,7 +2,7 @@
 This wiki page contains a step by step guide to install the Pybossa server. Further details can be found [here](http://docs.pybossa.com/en/latest/install.html)
 
 # Contents
-1. [Setting things up|https://github.com/97amarnathk/FRG-Crowdsourcing/wiki/Installing-the-Pybossa-Server#1-setting-things-up]
+1. [Setting things up](https://github.com/97amarnathk/FRG-Crowdsourcing/wiki/Installing-the-Pybossa-Server#1-setting-things-up)
 2. [Speeding up the site]
 3. [Configuring the database]
 
