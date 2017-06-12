@@ -1,6 +1,10 @@
 
 This wiki page contains a step by step guide to install the Pybossa server. Further details can be found [here](http://docs.pybossa.com/en/latest/install.html)
 
+# Contents
+1. Setting things up
+1.1 Lorem Ipsum Dolores
+
 ### Requirements Recommended
 * Ubuntu 14.04 LTS or above
 * Python 2.7.6 or above
