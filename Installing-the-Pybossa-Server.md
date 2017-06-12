@@ -90,7 +90,7 @@ In the contrib folder you will find a file named sentinel.conf that should be en
 
     redis-server contrib/sentinel.conf --sentinel
 
-### Speeding up the site
+## 2. Speeding up the site
 
 PYBOSSA comes with a Cache system that it is enabled by default. PYBOSSA uses a Redis server to cache some objects like projects, statistics, etc. The system uses the Sentinel feature of Redis, so you can have several master/slave nodes configured with Sentinel, and your PYBOSSA server will use them “automagically”.
 
@@ -120,7 +120,7 @@ Similarly, to get the tasks done by the worker, run:
 
 It is also recommended the use of supervisor for running these processes in an easier way and with a single command.
 
-### Configuring your Database
+## 3. Configuring your Database
 
 You need first to add a user to your PostgreSQL DB:
 
