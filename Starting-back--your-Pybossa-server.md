@@ -7,3 +7,22 @@ PYBOSSA uses redis sentinel node to load balance the queries and configure the m
 ```bash
 redis-server contrib/sentinel.conf --sentinel
 ```
+### 2. Run the scheduler and the worker
+
+PYBOSSA uses the Python libraries RQ and RQScheduler to allow slow or computationally-heavy tasks to be run in the background in an asynchronous way. Some of the tasks are run in a periodic, scheduled, basis, like the refreshment of the cache and notifications sent to users, while others, like the sending of mails are created in real time, responding to events that may happen inside the PYBOSSA server, like sending an email with a recovery password.
+
+To allow all this, you will need two additional Python processes to run in the background: the worker and the scheduler. The scheduler will create the periodic tasks while other tasks will be created dynamically. The worker will execute every of them.
+
+To run the scheduler, just run the following command in a console:
+
+```bash
+rqscheduler --host IP-of-your-redis-master-node
+```
+> **Note:** The default IP of your redis master node is **127.0.0.1**, so the default command should be:
+
+```bash
+rqscheduler --host IP-of-your-redis-master-node
+```
+ 
+
+
