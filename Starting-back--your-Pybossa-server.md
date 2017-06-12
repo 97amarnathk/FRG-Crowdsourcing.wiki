@@ -23,6 +23,12 @@ rqscheduler --host IP-of-your-redis-master-node
 ```bash
 rqscheduler --host 127.0.0.1
 ```
+
+### 3. Run the web server
+
+```bash
+python run.py
+```
  
 
 
