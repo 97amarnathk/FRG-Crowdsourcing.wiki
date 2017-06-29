@@ -27,21 +27,26 @@ PyBossa provides three schedulers for the project admin to choose from viz.
 
 ## The Custom Scheduler
 
-All of the existing schedulers take into account the completion of the project based on the tasks available and the task redundancy. However, the user is not taken into consideration while distributing tasks among them. 
+All of the existing schedulers take into account the completion of the project based on the tasks available and the task redundancy. However, the ability of user is not taken into consideration while distributing tasks among them. 
 
 The custom scheduler is built on this very consideration. A user is evaluated to start with by asking the user to attempt a **********Quiz**********. The quiz will have questions where in users will be asked to tag images, audio clips, videos and documents. The quiz will be created by the creator of the project. The creator is free to ask any kind of questions which will help us know in the user's potential to tag the available digital resource.
 
-**NOTE:** As this project is part of the National Virtual Library of India (NVLI), tasks to tag digital resource are only supported. Hence, the quiz will have questions related to tagging digital resources only.
+**NOTE:** As this project is part of the National Virtual Library of India (NVLI), tasks to tag and caption digital resource are only supported. Hence, the quiz will have questions related to tagging digital resources only.
 
 After attempting the quiz, the user will be evaluated based on his or her responses. The scores will be calculated according how well the user is able to tag resources of the four categories (Images, Audio, Video, PDF). 
 
-The scheduler will distribute only those tasks which the user is best at depending on the score he or she has achieved.
+*** Scheduler Algorithm ***
+1.The scheduler will distribute only those tasks which the user is best at depending on the score he or she has achieved in the quiz.
+2.Once a user has submitted a response(Task Run) for a given task, the scheduler will never send that task to the same user.
+3.It will send the same task to different users until the Task Redundancy is achieved. In other words, if a task has a redundancy value of 3, the task will be always sent until those 3 answers have been submitted. Once the 3 answers have been collected, the task will be marked as completed and it will not be sent again.
+4.When a user has submitted a response(Task Run) for a given task, the scheduler will send next task to the same user.
+5.The scheduler will be trying to get all the Task Runs for available tasks as soon as possible.
 
 
 
 
 
-
+ 
 
 
 
