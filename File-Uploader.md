@@ -1,7 +1,20 @@
 ## Project
    The project is a collection of tasks. It should have the unique name.
 ### Steps to create the project
+   * click on the **create** menu on the top of the navigation bar.
+     Fill the details of the project.
    * click on the **create** button.
-     Fill the details of the project.Then it will redirect to the update page where we can change our project details.
+     It will redirect to the update page where we can change our project details.
      we can set many changes like Allowing  Anonymous Contributors, setting a password for the project.
-   *
+   * click on the **save the changes** button.
+     That's it. you have successfully created the project.
+## Tasks
+    Each project has the set of tasks that can be distributed among several users.tasks are basically images, documents, videos and audios.Each task should be associated with the question set(it may be more than one).
+   * We can import the tasks by using many importers.There are many pybossa importers are available like Google Drive Spreadsheet and CSV.And there is newly added custom importer is available that is ** Local Importer **.
+### Local Importer 
+    Local Importer is custom importer which can take the files from the local machine.We can upload the files
+    in the format of zip and tar.gz only.In this compressed file, we can put files in any hierarchy.
+    ** The Local Importer ** internally classify the files into four categories like images, videos, documents and audios. And it deletes the unnecessary files.It will count the number of files in each category and display it to the user.User has the choice to select the files which have to upload. 
+## Adding Tasks to the Project By Using Local Importer
+   * By default After creating the project it automatically redirects to the **Local Importer**.
+   
