@@ -19,15 +19,16 @@
      Local Importer is custom importer which can take the files from the local machine.We can upload the files
      in the format of zip and tar.gz only.In this compressed file, we can put files in any hierarchy.
 
-     ** The Local Importer ** internally classify the files into four categories like images, videos, documents 
+     **The Local Importer** internally classify the files into four categories like images, videos, documents 
      and audios. And it deletes the unnecessary files.It will count the number of files in each category and 
-     display it to the user.User has the choice to select the files which have to upload.
+     display it to the user.The user has the choice to select the files which have to upload.
 
-     In this importer we have the graphical user interface for the writing questions for tasks which were uploaded.
-     We can add the multiple coice questions or normal questions.We can add as many questions we need for each
-     category .
-   > If the questions uploaded already for a particular category then it will not ask for that corresponding   
-     category.We can edit those questions in ** Edit Question ** module if the project is in the **draft stage**. 
+     In this importer, we have the graphical user interface for the writing questions for tasks which were uploaded.
+     We can add the multiple choice questions or normal questions.We can add as many questions we need for each
+     category.
+     **Note** : If the questions uploaded already for a particular category then it will not ask for that
+     corresponding category.We can edit those questions in **Edit Question** module if the project is in the
+     **draft stage**. 
 
 ## Adding Tasks to the Project By Using Local Importer
 
