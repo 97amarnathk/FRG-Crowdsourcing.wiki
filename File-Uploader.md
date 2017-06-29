@@ -15,9 +15,8 @@
      Google Drive Spreadsheet and CSV.And there is newly added custom importer is available that is 
      **Local Importer**.
 
-### Local Importer
+## Local Importer
  
-     **Note** : You can edit the questions when the project is in the only draft stage.
      Local Importer is custom importer which can take the files from the local machine.We can upload the files
      in the format of zip and tar.gz only.In this compressed file, we can put files in any hierarchy.
 
