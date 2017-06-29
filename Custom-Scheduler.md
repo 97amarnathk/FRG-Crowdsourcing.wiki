@@ -31,6 +31,8 @@ All of the existing schedulers take into account the completion of the project b
 
 The custom scheduler is built on this very consideration. A user is evaluated to start with by asking the user to attempt a **********Quiz**********. The quiz will have questions where in users will be asked to tag images, audio clips, videos and documents. The quiz will be created by the creator of the project. The creator is free to ask any kind of questions which will help us know in the user's potential to tag the available digital resource.
 
+**NOTE:** As this project is part of the National Virtual Library of India (NVLI), tasks to tag digital resource are only supported. Hence, the quiz will have questions related to tagging digital resources only.
+
 After attempting the quiz, the user will be evaluated based on his or her responses. The scores will be calculated according how well the user is able to tag resources of the four categories (Images, Audio, Video, PDF). 
 
 The scheduler will distribute only those tasks which the user is best at depending on the score he or she has achieved.
