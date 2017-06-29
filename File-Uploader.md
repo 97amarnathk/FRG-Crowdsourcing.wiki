@@ -1,12 +1,12 @@
 ## Project
    The project is a collection of tasks. It should have the unique name.
 ### Steps to create the project
-   * click on the **create** menu on the top of the navigation bar.
+   * Click on the **create** menu on the top of the navigation bar.
      Fill the details of the project.
-   * click on the **create** button.
+   * Click on the **create** button.
      It will redirect to the update page where we can change our project details.
      we can set many changes like Allowing  Anonymous Contributors, setting a password for the project.
-   * click on the **save the changes** button.
+   * Click on the **save the changes** button.
      That's it. you have successfully created the project.
 ## Tasks
   *  Each project has the set of tasks that can be distributed among several users.tasks are basically 
