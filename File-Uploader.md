@@ -27,6 +27,7 @@
      In this importer, we have the graphical user interface for the writing questions for tasks which were uploaded.
      We can add the multiple choice questions or normal questions.We can add as many questions we need for each
      category.
+
      **Note** : If the questions uploaded already for a particular category then it will not ask for that
      corresponding category.We can edit those questions in **Edit Question** module if the project is in the
      **draft stage**. 
