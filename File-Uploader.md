@@ -17,7 +17,7 @@
 
 ## Local Importer
  
-     Local Importer is custom importer which can take the files from the local machine.We can upload the files
+  -  Local Importer is custom importer which can take the files from the local machine.We can upload the files
      in the format of zip and tar.gz only.In this compressed file, we can put files in any hierarchy.
 
      **The Local Importer** internally classify the files into four categories like images, videos, documents 
