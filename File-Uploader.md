@@ -32,5 +32,12 @@
 
 ## Adding Tasks to the Project By Using Local Importer
 
-   * By default After creating the project it automatically redirects to the **Local Importer**.
+   * By default, After creating the project it automatically redirects to the **Local Importer**.other wise if 
+     you want to upload the tasks for the second time then follow the below steps.
+       - Click on the **Draft project, complete it!** button.
+       - Now you can see the **Import tasks** cart. Click on **Import** link.
+       - Choose the Local **Importer** cart.And click on **Import Data** link.
+   * Upload the file which is in zip or tar.gz.
+   * Choose the files which you want to crowdsource.
+   * Write the question for those corresponding files.we can add multiple choice questions also.
    
