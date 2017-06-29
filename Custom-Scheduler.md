@@ -35,7 +35,7 @@ The custom scheduler is built on this very consideration. A user is evaluated to
 
 After attempting the quiz, the user will be evaluated based on his or her responses. The scores will be calculated according how well the user is able to tag resources of the four categories (Images, Audio, Video, PDF). 
 
-*** Scheduler Algorithm ***
+* **Scheduler Algorithm**
 1. The scheduler will distribute only those tasks which the user is best at depending on the score he or she has achieved in the quiz.
 2. Once a user has submitted a response(Task Run) for a given task, the scheduler will never send that task to the same user.
 3. It will send the same task to different users until the Task Redundancy is achieved. In other words, if a task has a redundancy value of 3, the task will be always sent until those 3 answers have been submitted. Once the 3 answers have been collected, the task will be marked as completed and it will not be sent again.
