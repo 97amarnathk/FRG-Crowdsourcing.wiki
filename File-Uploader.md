@@ -27,8 +27,10 @@
      in the format of zip and tar.gz only.In this compressed file, we can put files in any hierarchy.
 
      The **Local Importer** internally classify the files into four categories like images, videos, documents 
-     and audios. And it deletes the unnecessary files.It will count the number of files in each category and 
-     display it to the user.The user has the choice to select the files which have to upload.
+     and audios. And it deletes the unnecessary files.And classified files will be stored on the server.It will count 
+     the number of files in each category and display it to the user.The user has the choice to select the files 
+     which have to upload.User should select at least one of the category.If the user did not choose any one of 
+     the file then it will again redirect to page where we can upload the files.
 
      In the **Local Importer**, we have the graphical user interface for the writing questions for tasks which 
      were uploaded.
@@ -42,7 +44,7 @@
    * If you are in the home page then follow the below steps.
        - Click on your name which is in the right corner of the navigation bar.
        - Click on My Projects and select the project which is in the **draft** stage.
-   * Now you can **Draft project, complete it!** button.
+   * Now you can see **Draft project, complete it!** button.
    * You can many cards on this page. Then select the **Import Task** card.Click on **IMPORT** link.
    * Choose the any of the Importer card.And click on *Import Data*.It will navigate into the corresponding 
      Importer page.Select the Google spreadsheet or CSV file.
