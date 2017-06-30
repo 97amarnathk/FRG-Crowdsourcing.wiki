@@ -60,11 +60,5 @@
    * Upload the file which is in zip or tar.gz.
    * Choose the files which you want to crowdsource.
    * Write the question for those corresponding files.we can add multiple choice questions also.
-## Editing Questions for tasks which were uploaded by using **Local Importer**
-
-   **Note** : You can edit the questions when the project is in the only draft stage.
-   * Click on the **Draft project, complete it!** button
-   * Choose the **Questions Editor for the Local Importer** cart. And click on the Edit questions.
-   * Now you can do CRUD (create, read , update ,delete) operations on those questions.
-   * Click on **submit** to save the changes.  
+  
    
