@@ -15,7 +15,7 @@
      Google Drive Spreadsheet and CSV.And there is newly added custom importer is available that is 
      **Local Importer**.
 ## Pybossa Importers
-  * Tasks can be imported by using CSV file or google spread sheet
+  * Tasks can be imported by using CSV file or google spreadsheet
       -  Google Spreadsheet
           - The Questions and URLs of tasks can be specified in the Google spreadsheet.Internally it converts into JSON object and stores in the database.
       -  CSV url
@@ -30,7 +30,7 @@
      and audios. And it deletes the unnecessary files.And classified files will be stored on the server.It will count 
      the number of files in each category and display it to the user.The user has the choice to select the files 
      which have to upload.User should select at least one of the category.If the user did not choose any one of 
-     the file then it will again redirect to page where we can upload the files.
+     the files then it will again redirect to page where we can upload the files.
 
      In the **Local Importer**, we have the graphical user interface for the writing questions for tasks which 
      were uploaded.
@@ -41,11 +41,11 @@
      corresponding category.We can edit those questions in **Edit Question** module if the project is in the
      **draft stage**. 
 ## Adding Tasks to the project By Using Pybossa Importers
-   * If you are in the home page then follow the below steps.
+   * If you are on the home page then follow the below steps.
        - Click on your name which is in the right corner of the navigation bar.
        - Click on My Projects and select the project which is in the **draft** stage.Click on **MORE INFO**
    * Now you can see navigation menu on the left side
-   * Click in the **Tasks** link which is on the left side local navigation menu.
+   * Click on the **Tasks** link which is on the left side local navigation menu.
    * You can many cards on this page. Then select the **Import Task** card.Click on **IMPORT** link.
    * Choose the any of the Importer card.And click on *Import Data*.It will navigate into the corresponding 
      Importer page.Select the Google spreadsheet or CSV file.
@@ -55,7 +55,7 @@
 
    * By default, After creating the project it automatically redirects to the **Local Importer**.other wise if 
      you want to upload the tasks for the second time then follow the below steps.
-         *   If you are in the home page then follow the below steps.othewise Click on the "Draft project, complete it!" button
+        * If you are on the home page then follow the below steps.otherwise Click on the "Draft project, complete it!" button
               - Click on your name which is in the right corner of the navigation bar.
               - Click on My Projects and select the project which is in the **draft** stage.Click on **MORE INFO**
               - Now you can see navigation menu on the left side
