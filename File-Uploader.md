@@ -56,10 +56,10 @@
    * By default, After creating the project it automatically redirects to the **Local Importer**.other wise if 
      you want to upload the tasks for the second time then follow the below steps.
         * If you are on the home page then follow the below steps.otherwise Click on the "Draft project, complete it!" button
-              - Click on your name which is in the right corner of the navigation bar.
-              - Click on My Projects and select the project which is in the **draft** stage.Click on **MORE INFO**
-              - Now you can see navigation menu on the left side
-              - Click in the **Tasks** link which is on the left side local navigation menu.
+            - Click on your name which is in the right corner of the navigation bar.
+            - Click on My Projects and select the project which is in the **draft** stage.Click on **MORE INFO**
+            - Now you can see navigation menu on the left side
+            - Click in the **Tasks** link which is on the left side local navigation menu.
 
        - Now you can see the **Import tasks** cart. Click on **Import** link.
        - Choose the Local **Importer** cart.And click on **Import Data** link.
