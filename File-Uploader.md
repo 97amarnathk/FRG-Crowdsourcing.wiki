@@ -43,8 +43,9 @@
 ## Adding Tasks to the project By Using Pybossa Importers
    * If you are in the home page then follow the below steps.
        - Click on your name which is in the right corner of the navigation bar.
-       - Click on My Projects and select the project which is in the **draft** stage.
-   * Now you can see **Draft project, complete it!** button.
+       - Click on My Projects and select the project which is in the **draft** stage.Click on **MORE INFO**
+   * Now you can see navigation menu on the left side
+   * Click in the **Tasks** link which is on the left side local navigation menu.
    * You can many cards on this page. Then select the **Import Task** card.Click on **IMPORT** link.
    * Choose the any of the Importer card.And click on *Import Data*.It will navigate into the corresponding 
      Importer page.Select the Google spreadsheet or CSV file.
@@ -54,7 +55,12 @@
 
    * By default, After creating the project it automatically redirects to the **Local Importer**.other wise if 
      you want to upload the tasks for the second time then follow the below steps.
-       - Click on the **Draft project, complete it!** button.
+       * If you are in the home page then follow the below steps.othewise Click on the "Draft project, complete it!" button
+           - Click on your name which is in the right corner of the navigation bar.
+           - Click on My Projects and select the project which is in the **draft** stage.Click on **MORE INFO**
+           - Now you can see navigation menu on the left side
+           - Click in the **Tasks** link which is on the left side local navigation menu.
+
        - Now you can see the **Import tasks** cart. Click on **Import** link.
        - Choose the Local **Importer** cart.And click on **Import Data** link.
    * Upload the file which is in zip or tar.gz.
