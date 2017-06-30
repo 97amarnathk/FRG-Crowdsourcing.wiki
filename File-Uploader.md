@@ -14,6 +14,12 @@
   *  We can import the tasks by using many importers.There are many pybossa importers are available like
      Google Drive Spreadsheet and CSV.And there is newly added custom importer is available that is 
      **Local Importer**.
+## Pybossa Importers
+  * Tasks can be imported by using CSV file or google spread sheet
+      -  Google Spreadsheet
+          - The Questions and URLs of tasks can be specified in the Google spreadsheet.Internally it converts into JSON object and stores in the database.
+      -  CSV url
+          - The Questions and URLs of tasks can be specified in the Comma separated values.Internally it converts into JSON object and stores in the database.
 
 ## Local Importer
  
@@ -32,6 +38,15 @@
      **Note** : If the questions uploaded already for a particular category then it will not ask for that
      corresponding category.We can edit those questions in **Edit Question** module if the project is in the
      **draft stage**. 
+## Adding Tasks to the project By Using Pybossa Importers
+   If you are in the home page then follow the below steps
+       * Click on your name which is in the right corner of the navigation bar.
+       * Click on My Projects and select the project which is in the **draft** stage.
+   * Now you can **Draft project, complete it!** button.
+   * You can many cards on this page. Then select the **Import Task** card.Click on **IMPORT** link.
+   * Choose the any of the Importer card.And click on *Import Data*.It will navigate into the corresponding 
+     Importer page.Select the Google spreadsheet or CSV file.
+   * Click on the **Import** button. That's it will import all tasks which you specified in the corresponding file.
 
 ## Adding Tasks to the Project By Using Local Importer
 
