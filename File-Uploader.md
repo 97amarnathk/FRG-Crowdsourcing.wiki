@@ -39,9 +39,9 @@
      corresponding category.We can edit those questions in **Edit Question** module if the project is in the
      **draft stage**. 
 ## Adding Tasks to the project By Using Pybossa Importers
-   If you are in the home page then follow the below steps
-       * Click on your name which is in the right corner of the navigation bar.
-       * Click on My Projects and select the project which is in the **draft** stage.
+   If you are in the home page then follow the below steps.
+       - Click on your name which is in the right corner of the navigation bar.
+       - Click on My Projects and select the project which is in the **draft** stage.
    * Now you can **Draft project, complete it!** button.
    * You can many cards on this page. Then select the **Import Task** card.Click on **IMPORT** link.
    * Choose the any of the Importer card.And click on *Import Data*.It will navigate into the corresponding 
