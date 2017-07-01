@@ -1,5 +1,3 @@
-## User Interface for Editing Questions
-
 ### Problems found in PYBOSSA -
 
 * There is no user interface for editing questions.
